@@ -333,7 +333,7 @@ export default {
           "d1.mk": "https://d1.mk/short",
         },
         customBackend: {
-          "Mus提供-通用后端": "https://subapi.mus.pp.ua",
+          "Mus提供-通用后端": "https://subapi.geekmus.com",
           "CM提供-负载均衡后端": "https://subapi.cmliussss.net",
           "CM提供-应急备用后端": "https://subapi.fxxk.dedyn.io",
           "肥羊提供-增强型后端": "https://url.v1.mk",
